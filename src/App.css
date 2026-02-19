@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  background-color: #0B0B0F;
+  font-family: 'Poppins', sans-serif;
+  color: #EAEAEA;
+}
+
+h1, h2, h3 {
+  font-family: 'Orbitron', sans-serif;
+  color: #FF003C;
+  letter-spacing: 2px;
+}
+
+.navbar {
+  background-color: #111;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #C3073F;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #FF003C;
+}
+
+.nav-links span {
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.nav-links span:hover {
+  color: #FF003C;
+}
+
+.container {
+  padding: 40px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 60px;
+}
+
+.card {
+  width: 180px;
+  height: 260px;
+  background: #14141A;
+  border: 2px solid #C3073F;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #FF003C;
+}
+
+.button {
+  background-color: #C3073F;
+  border: none;
+  padding: 12px 24px;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 20px;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background-color: #FF003C;
+  box-shadow: 0 0 10px #FF003C;
+}
+
+.round-box {
+  background-color: #14141A;
+  padding: 30px;
+  border-left: 5px solid #C3073F;
+  margin-bottom: 40px;
+}
+
+.footer {
+  margin-top: 60px;
+  padding: 20px;
+  text-align: center;
+  background-color: #111;
+  border-top: 2px solid #C3073F;
+}
+/* FLIP CARD STYLE */
+
+.flip-card {
+  background-color: transparent;
+  width: 180px;
+  height: 260px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.flip-card.locked {
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.7s;
+  transform-style: preserve-3d;
+}
+
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card.flipped {
+  animation: redPulse 1.2s infinite alternate;
+}
+
+@keyframes redPulse {
+  0% {
+    box-shadow: 0 0 10px #C3073F,
+                0 0 20px #C3073F,
+                0 0 30px #C3073F;
+  }
+  100% {
+    box-shadow: 0 0 20px #FF003C,
+                0 0 40px #FF003C,
+                0 0 60px #FF003C;
+  }
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border: 2px solid #C3073F;
+}
+
+.flip-card-front {
+  background: #14141A;
+  font-size: 50px;
+  color: #FF003C;
+}
+
+.flip-card-back {
+  background: #0F0F14;
+  color: #FF003C;
+  transform: rotateY(180deg);
+  font-size: 40px;
+   text-shadow: 0 0 10px #FF003C;
+}
+
+.flip-card-back p {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #EAEAEA;
+}
+
